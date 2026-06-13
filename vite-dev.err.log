@@ -1,0 +1,95 @@
+[33m(!) Experimental optimizeDeps.disabled and deps pre-bundling during build were removed in Vite 5.1.
+    To disable the deps optimizer, set optimizeDeps.noDiscovery to true and optimizeDeps.include as undefined or empty.
+    Please remove optimizeDeps.disabled from your config.
+    
+  [39m
+[2m12:18:26 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: spawn EPERM[39m
+  Plugin: [35mvite:client-inject[39m
+  File: [36mC:/Users/DELL/Documents/Super Admin New/node_modules/react/jsx-runtime.js[39m
+      at ChildProcess.spawn (node:internal/child_process:420:11)
+      at Object.spawn (node:child_process:753:9)
+      at ensureServiceIsRunning (C:\Users\DELL\Documents\Super Admin New\node_modules\esbuild\lib\main.js:1978:29)
+      at transform (C:\Users\DELL\Documents\Super Admin New\node_modules\esbuild\lib\main.js:1878:37)
+      at replaceDefine (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:39968:24)
+      at TransformPluginContext.transform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:41190:22)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:42454:19)
+      at async loadAndTransform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:35845:27)
+[2m12:18:26 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: spawn EPERM
+  Plugin: [35mvite:client-inject[39m
+  File: [36mC:/Users/DELL/Documents/Super Admin New/node_modules/react/jsx-runtime.js[39m
+[2m12:18:26 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: spawn EPERM[39m
+  Plugin: [35mvite:client-inject[39m
+  File: [36mC:/Users/DELL/Documents/Super Admin New/node_modules/react/index.js[39m
+      at ChildProcess.spawn (node:internal/child_process:420:11)
+      at Object.spawn (node:child_process:753:9)
+      at ensureServiceIsRunning (C:\Users\DELL\Documents\Super Admin New\node_modules\esbuild\lib\main.js:1978:29)
+      at transform (C:\Users\DELL\Documents\Super Admin New\node_modules\esbuild\lib\main.js:1878:37)
+      at replaceDefine (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:39968:24)
+      at TransformPluginContext.transform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:41190:22)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:42454:19)
+      at async loadAndTransform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:35845:27)
+[2m12:18:27 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: spawn EPERM
+  Plugin: [35mvite:client-inject[39m
+  File: [36mC:/Users/DELL/Documents/Super Admin New/node_modules/react/index.js[39m
+[2m12:18:27 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: spawn EPERM[39m
+  Plugin: [35mvite:client-inject[39m
+  File: [36mC:/Users/DELL/Documents/Super Admin New/node_modules/react-dom/client.js[39m
+      at ChildProcess.spawn (node:internal/child_process:420:11)
+      at Object.spawn (node:child_process:753:9)
+      at ensureServiceIsRunning (C:\Users\DELL\Documents\Super Admin New\node_modules\esbuild\lib\main.js:1978:29)
+      at transform (C:\Users\DELL\Documents\Super Admin New\node_modules\esbuild\lib\main.js:1878:37)
+      at replaceDefine (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:39968:24)
+      at TransformPluginContext.transform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:41190:22)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:42454:19)
+      at async loadAndTransform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:35845:27)
+[2m12:18:27 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: spawn EPERM
+  Plugin: [35mvite:client-inject[39m
+  File: [36mC:/Users/DELL/Documents/Super Admin New/node_modules/react-dom/client.js[39m
+[2m12:18:27 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: spawn EPERM
+  Plugin: [35mvite:client-inject[39m
+  File: [36mC:/Users/DELL/Documents/Super Admin New/node_modules/react/jsx-runtime.js[39m
+[2m12:18:27 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: spawn EPERM
+  Plugin: [35mvite:client-inject[39m
+  File: [36mC:/Users/DELL/Documents/Super Admin New/node_modules/react/index.js[39m
+[2m12:18:33 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: spawn EPERM
+  Plugin: [35mvite:client-inject[39m
+  File: [36mC:/Users/DELL/Documents/Super Admin New/node_modules/react/index.js[39m
+[2m12:18:33 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: spawn EPERM
+  Plugin: [35mvite:client-inject[39m
+  File: [36mC:/Users/DELL/Documents/Super Admin New/node_modules/react/index.js[39m
+[2m12:18:33 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: spawn EPERM[39m
+  Plugin: [35mvite:client-inject[39m
+  File: [36mC:/Users/DELL/Documents/Super Admin New/node_modules/react/jsx-runtime.js[39m
+      at ChildProcess.spawn (node:internal/child_process:420:11)
+      at Object.spawn (node:child_process:753:9)
+      at ensureServiceIsRunning (C:\Users\DELL\Documents\Super Admin New\node_modules\esbuild\lib\main.js:1978:29)
+      at transform (C:\Users\DELL\Documents\Super Admin New\node_modules\esbuild\lib\main.js:1878:37)
+      at replaceDefine (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:39968:24)
+      at TransformPluginContext.transform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:41190:22)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:42454:19)
+      at async loadAndTransform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:35845:27)
+      at async viteTransformMiddleware (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:37369:24)
+[2m12:18:33 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: spawn EPERM[39m
+  Plugin: [35mvite:client-inject[39m
+  File: [36mC:/Users/DELL/Documents/Super Admin New/node_modules/react/index.js[39m
+      at ChildProcess.spawn (node:internal/child_process:420:11)
+      at Object.spawn (node:child_process:753:9)
+      at ensureServiceIsRunning (C:\Users\DELL\Documents\Super Admin New\node_modules\esbuild\lib\main.js:1978:29)
+      at transform (C:\Users\DELL\Documents\Super Admin New\node_modules\esbuild\lib\main.js:1878:37)
+      at replaceDefine (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:39968:24)
+      at TransformPluginContext.transform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:41190:22)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:42454:19)
+      at async loadAndTransform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:35845:27)
+      at async viteTransformMiddleware (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:37369:24)
+[2m12:18:33 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: spawn EPERM[39m
+  Plugin: [35mvite:client-inject[39m
+  File: [36mC:/Users/DELL/Documents/Super Admin New/node_modules/react-dom/client.js[39m
+      at ChildProcess.spawn (node:internal/child_process:420:11)
+      at Object.spawn (node:child_process:753:9)
+      at ensureServiceIsRunning (C:\Users\DELL\Documents\Super Admin New\node_modules\esbuild\lib\main.js:1978:29)
+      at transform (C:\Users\DELL\Documents\Super Admin New\node_modules\esbuild\lib\main.js:1878:37)
+      at replaceDefine (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:39968:24)
+      at TransformPluginContext.transform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:41190:22)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:42454:19)
+      at async loadAndTransform (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:35845:27)
+      at async viteTransformMiddleware (file:///C:/Users/DELL/Documents/Super%20Admin%20New/node_modules/vite/dist/node/chunks/dep-Dm0c1Wj2.js:37369:24)
